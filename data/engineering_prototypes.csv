@@ -1,0 +1,10 @@
+Study,System,Maturity,What was tested,Link
+Barua et al. (2026),On-device wound analysis with a local language model,Proposed or bench,Design with offline operation and federated learning,https://doi.org/10.1109/mcom.001.2500767
+Alghamdi et al. (2022),Multifactor authentication with hardware fingerprints,Formal analysis,Formal and informal security analysis,https://doi.org/10.1155/2022/5394942
+Rehman et al. (2018),Small cell in the vehicle for video,Simulated,"Loss, throughput, and delay against a macrocell",https://doi.org/10.1109/honet.2018.8551336
+Guo et al. (2025),Fog computing for telehealth sensors,Simulated,Latency -50% and energy -20% against a cloud-only design,https://doi.org/10.47852/bonviewjdsis52024941
+Ahmed et al. (2023),Edge-AI ambulance routing protocol,Simulated or bench,Three congestion cases,https://doi.org/10.1109/jiot.2023.3243235
+Zhai et al. (2021),5G smart ambulance,Laboratory prototype,Service quality,https://doi.org/10.1109/MNET.011.2000014
+Buchgraber-Schnalzer et al. (2025),FHIR ambulance record app,Laboratory prototype,User requirements and prototype,https://doi.org/10.3233/SHTI250179
+Berlet et al. (2022),Remote ultrasound over sliced 5G,Field test,"Latency, throughput, and ratings by 20 raters",https://doi.org/10.2196/36824
+Singh et al. (2022),"5G, LTE, and NB-IoT coverage from a vehicle",Field test,Coverage along routes,https://doi.org/10.1109/ants56424.2022.10227789

@@ -1,0 +1,8 @@
+Input,Base value,Range,Monte Carlo distribution,Status,Source and note
+"P_I, identification",0.842,0.70 to 0.98 (assumed),"Beta(16.5, 3.5)",Proxy,Yperzeele et al. (2014): 16 of 19 electronic identity transfers. May overlap with network failure.
+"P_M, record matching",0.73,0.637 to 0.935 (published),Uniform over the range (assumed shape),Published,"Martin et al. (2018): 1,398 of 1,916. Range: Grannis et al. (2022)"
+"P_N, network session",0.871,0.762 to 0.953 (published),Equal mixture of four Beta distributions,Published,41/43 Yperzeele et al. (2014); 28/30 Lippman et al. (2016); about 40/48 Winter et al. (2019) (reconstructed from 40 sessions and 17% unavailable); 32/42 Harahsheh et al. (2024)
+"P_N, two networks",0.94,,,Published,Winter et al. (2019): both networks unavailable in 6%
+"P_R, retrieval",0.95,0.80 to 0.99,"Triangular(0.80, 0.95, 0.99)",Assumed,No field value found
+"P_C, completeness",0.863,0.60 to 0.95 (assumed),"Triangular(0.60, 0.863, 0.95)",Proxy,Zahl-Holmstad et al. (2023): mean completeness of medication information per note
+"q, lookup started by crew",0.162,1 for automatic lookup,"Beta(4332.5, 22422.5)",Published,"Finnell & Overhage (2010): 4,332 of 26,754 contacts"

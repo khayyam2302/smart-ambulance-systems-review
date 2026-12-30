@@ -1,0 +1,19 @@
+Highest level of testing,Study,Result,Link
+"Laboratory, simulated, or expert comparison",Lee et al. (2024),Area under the curve 0.82 against 0.74 for experts,https://doi.org/10.3349/ymj.2023.0341
+"Laboratory, simulated, or expert comparison",Miller et al. (2025),75.0% of diagnoses correct,https://doi.org/10.1080/10903127.2025.2460775
+"Laboratory, simulated, or expert comparison",Wang et al. (2026),75% of actions given; 12 fabricated statements,https://doi.org/10.1080/10903127.2026.2668008
+"Laboratory, simulated, or expert comparison",Chen et al. (2025),Character error rate 52.9% in real noise,https://doi.org/10.1016/j.ijmedinf.2025.106029
+Internal validation only,Blomberg et al. (2019),Sensitivity 84.1% against 72.5% for dispatchers,https://doi.org/10.1016/j.resuscitation.2019.01.015
+Internal validation only,Mayampurath et al. (2021),c-statistic 0.73 against 0.67 (p = .17),https://doi.org/10.1161/strokeaha.120.033580
+Internal validation only,Saban et al. (2026),0.84 for stroke at 2.0% prevalence,https://doi.org/10.1038/s41598-026-37069-x
+Internal validation only,Eder et al. (2026),0.85 against 0.82 for a simple scale,https://doi.org/10.1038/s41598-026-80551-9
+"Validation across time, sites, or countries",Garcia et al. (2026),Balanced accuracy 82.1% to 84.4%,https://doi.org/10.1093/esj/aakag112
+"Validation across time, sites, or countries",Spangler et al. (2019),Area under the curve 0.79 to 0.89,https://doi.org/10.1371/journal.pone.0226518
+"Validation across time, sites, or countries",Al-Zaiti et al. (2023),Area under the curve 0.91,https://doi.org/10.1038/s41591-023-02396-3
+"Validation across time, sites, or countries",Demandt et al. (2025),0.70 alone; 0.83 when added to a clinical score,https://doi.org/10.1136/bmjhci-2024-101292
+"Validation across time, sites, or countries",Uchida et al. (2022),0.88 to 0.89 for large vessel occlusion,https://doi.org/10.1007/s12975-021-00937-x
+"Validation across time, sites, or countries",Sigle et al. (2026),Area under the curve 0.87,https://doi.org/10.1016/j.landig.2025.100945
+"Validation across time, sites, or countries",Miles et al. (2022),Area under the curve 0.81,https://doi.org/10.1371/journal.pone.0276515
+Prospective use without a trial,Chen et al. (2022),Reading in 37 s against 113 s for physicians,https://doi.org/10.3389/fcvm.2022.1001982
+Randomized trial,Blomberg et al. (2021),Recognition 93.1% against 90.5% (p = .15),https://doi.org/10.1001/jamanetworkopen.2020.32320
+Randomized trial,Spangler et al. (2026),Correct choice 68.3% against 62.5%,https://doi.org/10.1371/journal.pmed.1004770

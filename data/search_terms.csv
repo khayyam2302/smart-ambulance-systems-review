@@ -1,0 +1,7 @@
+Block,Terms
+Setting (combined with each block),ambulance; emergency medical services; prehospital; paramedic
+Integration,electronic health record; health information exchange; interoperability; record linkage; patient matching; FHIR
+Analysis,machine learning; deep learning; large language model; decision support; explainable AI; external validation
+Communication and security,telemedicine; 5G; edge computing; latency; authentication; ransomware; downtime
+Application,prenotification; handover; destination; bypass; mobile stroke unit; outcome feedback
+Sources,"PubMed; OpenAlex; Consensus; web searches for regulations, standards, and engineering papers; references of key reviews"

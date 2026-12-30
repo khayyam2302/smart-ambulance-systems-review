@@ -1,0 +1,27 @@
+Analysis,Item,Result
+Base case,Effective accessibility,0.439
+"Scenario, records per 1,000","Crew request, 2009 use",71
+"Scenario, records per 1,000","Crew request, better matching",91
+"Scenario, records per 1,000",Automatic lookup,439
+"Scenario, records per 1,000",Automatic + better matching,562
+"Scenario, records per 1,000",Automatic + matching + two networks,607
+One-way range of P_effective,Identification,0.365 to 0.510
+One-way range of P_effective,Matching,0.383 to 0.562
+One-way range of P_effective,Network,0.384 to 0.480
+One-way range of P_effective,Retrieval,0.369 to 0.457
+One-way range of P_effective,Completeness,0.305 to 0.483
+"Monte Carlo, automatic lookup, per 1,000","2.5%, median, 97.5%",255 / 405 / 592
+"Monte Carlo, crew request, per 1,000","2.5%, median, 97.5%",41 / 66 / 96
+Share of log variance,Identification,24%
+Share of log variance,Matching,26%
+Share of log variance,Network,26%
+Share of log variance,Retrieval,4%
+Share of log variance,Completeness,19%
+"Dependence, Gaussian copula",Correlation 0,0.439
+"Dependence, Gaussian copula",Correlation 0.2,0.497
+"Dependence, Gaussian copula",Correlation 0.4,0.554
+"Dependence, Gaussian copula",Correlation 0.6,0.611
+"Dependence, Gaussian copula",Correlation 0.8,0.672
+Theoretical bounds,Lowest and highest,0.255 to 0.730
+"Wrong-person records per 1,000 automatic lookups",PPV 99.95% (Grannis 2022),0.3
+"Wrong-person records per 1,000 automatic lookups",6.96% false matches in looser steps (Chikani 2020),42.8
